@@ -1,7 +1,7 @@
 ## Hi there, I'm Zulfiquar Nayeem 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=935&lines=AI+Automation+Specialist+at+Vendasta;Conversational+AI+%7C+Prompt+Engineering+%7C+LLM+Testing;Transforming+challenges+into+Digital+Solutions;Turning+Data+into+Actionable+Insights" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=935&lines=Developer+at+Saskatchewan+Assessment+Management+Agency;AI+Automation+%7C+Prompt+Engineering+%7C+Python;Transforming+challenges+into+Digital+Solutions;Turning+Data+into+Actionable+Insights" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -11,9 +11,9 @@
 </p>
 
 ## 🚀 About Me
-I'm an AI Automation Specialist at Vendasta in Saskatoon. I design, test and run the AI receptionists and lead follow-up automations for 20 home-services franchise brands and 3,600+ local business locations. These assistants answer customers by chat and SMS, check availability and book appointments.
+I'm a Developer at the Saskatchewan Assessment Management Agency (SAMA). I bring hands-on experience in AI automation, Python and data, and I enjoy turning complex, repeated work into reliable tools.
 
-My work covers prompt engineering and moving assistants to newer AI models without changing how they behave, automated test suites that check every change before it reaches customers, SMS and email follow-up automations, and Python tools and AI agents that turn repeated work into one-step processes for my team.
+Before SAMA, I was an AI Automation Specialist at Vendasta in Saskatoon. I designed, tested and ran the AI receptionists and lead follow-up automations for 20 home-services franchise brands and 3,600+ local business locations. Those assistants answered customers by chat and SMS, checked availability and booked appointments. My work covered prompt engineering and moving assistants to newer AI models without changing how they behaved, automated test suites that checked every change before it reached customers, SMS and email follow-up automations, and Python tools and AI agents that turned repeated work into one-step processes for my team.
 
 Before Vendasta, I spent a year in Grid Operations at SaskPower, writing Python for the real-time contingency analysis tool (PSSO) and building Power BI displays that gave executives and operators real-time and historical views of system operations. I've also built websites with React, Node.js and HubL, and I hold a BSc in Computer Science from the University of Regina.
 
