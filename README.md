@@ -11,7 +11,7 @@
 </p>
 
 ## 🚀 About Me
-I'm a Developer at the Saskatchewan Assessment Management Agency (SAMA). I bring hands-on experience in AI automation, Python and data, and I enjoy turning complex, repeated work into reliable tools.
+I'm a Developer at the Saskatchewan Assessment Management Agency (SAMA), in the Information Services Division, where I work on the agency's custom and commercial applications, application support, and custom reports and data extracts. I bring hands-on experience in AI automation, Python and data, and I enjoy turning complex, repeated work into reliable tools.
 
 Before SAMA, I was an AI Automation Specialist at Vendasta in Saskatoon. I designed, tested and ran the AI receptionists and lead follow-up automations for 20 home-services franchise brands and 3,600+ local business locations. Those assistants answered customers by chat and SMS, checked availability and booked appointments. My work covered prompt engineering and moving assistants to newer AI models without changing how they behaved, automated test suites that checked every change before it reached customers, SMS and email follow-up automations, and Python tools and AI agents that turned repeated work into one-step processes for my team.
 
