@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/zulfinayeem"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
   <a href="mailto:zulfiquaremon@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
-  <a href="https://zulfi05.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-orange?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://zulfiquarnayeem.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit-orange?style=for-the-badge&logo=githubpages&logoColor=white"></a>
 </p>
 
 ## 🚀 About Me
@@ -19,7 +19,7 @@ Before Vendasta, I spent a year in Grid Operations at SaskPower, writing Python 
 
 Outside of work, I enjoy playing Valorant and FIFA, hanging out with friends, travelling, reading manga, watching anime, and playing in a local cricket league.
 
-### [🏆 Check Out My Full Portfolio Website](https://zulfi05.github.io/)
+### [🏆 Check Out My Full Portfolio Website](https://zulfiquarnayeem.pages.dev/)
 
 ## 🛠️ Technical Skillset
 
